@@ -1,4 +1,4 @@
-# Installing Jekyll
+# Installing Jekyll on Windows
 
 The easiest way to run Jekyll is by using the [RubyInstaller](https://rubyinstaller.org/) for Windows.
 
