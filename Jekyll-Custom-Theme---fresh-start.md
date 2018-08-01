@@ -10,7 +10,7 @@ newer here, older versions need to [install the Devkit](https://github.com/onecl
 
 1. Download and Install a **Ruby+Devkit** version from [RubyInstaller Downloads](https://rubyinstaller.org/downloads/). Use default
 options for installation.
-2. Open a new command prompt window from the start menu, so that changes to the PATH
+2. Open a new command prompt window from the start menu, so that changes to the `PATH`
 environment variable becomes effective. Install Jekyll and Bundler via:
-gem install jekyll bundler
-3. Check if Jekyll installed properly: jekyll -v
+`gem install jekyll bundler`
+3. Check if Jekyll installed properly: `jekyll -v`
