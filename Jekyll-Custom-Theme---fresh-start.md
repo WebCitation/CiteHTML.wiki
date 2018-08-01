@@ -16,5 +16,5 @@
 > `gem install jekyll bundler`
 > 3. Check if Jekyll installed properly: `jekyll -v`
 
-### This Quote has been taken from https://jekyllrb.com/docs/windows/#installing-jekyll
+* _**This Quote has been taken from** https://jekyllrb.com/docs/windows/#installing-jekyll_
 ___
