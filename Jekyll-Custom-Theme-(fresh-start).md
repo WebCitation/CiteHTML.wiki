@@ -30,3 +30,5 @@
 > 
 > If you’re unfamiliar with creating Ruby gems, don’t worry. Jekyll will help you scaffold a new theme
 > with the `new-theme` command. Run `jekyll new-theme` with the theme name as an argument.
+
+ * Example: `jekyll new-theme jekyll-theme-awesome`
