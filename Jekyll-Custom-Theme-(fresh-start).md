@@ -18,3 +18,11 @@
 
 * _**This Quote has been taken from** https://jekyllrb.com/docs/windows/#installing-jekyll_
 ___
+
+# Creating a gem-based theme
+
+If you’re a Jekyll theme developer (rather than just a consumer of themes), you can package up
+your theme in RubyGems and allow users to install it through Bundler.
+
+If you’re unfamiliar with creating Ruby gems, don’t worry. Jekyll will help you scaffold a new theme
+with the `new-theme` command. Run `jekyll new-theme` with the theme name as an argument.
